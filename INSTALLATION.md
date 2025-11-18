@@ -109,11 +109,9 @@ You should see output showing the Tor version number.
 Clone the Robin repository to your local machine:
 
 ```bash
-git clone https://github.com/APURV-USERNAME/robin.git
+git clone https://github.com/apurvsinghgautam/robin
 cd robin
 ```
-
-Replace `APURV-USERNAME` with the actual GitHub username.
 
 ---
 
